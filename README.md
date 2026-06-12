@@ -33,7 +33,7 @@ The project solves critical business use cases using highly optimized, standard-
 
 1. Clone the repository to your local machine:
    ```bash
-   git clone [https://github.com/bayramovh062-ui/sql_task](https://github.com/bayramovh062-ui/sql_task)
+   git clone [https://github.com/yuchixw-ui/sql_task](https://github.com/yuchixw-ui/sql_task)
 
 2. Open the .sql scripts in your preferred SQL client (e.g., DBeaver, MySQL Workbench, DataGrip).
 
